@@ -1,0 +1,23 @@
+{
+  "story_root": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES",
+  "obsoleted_root": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\obsoleted data",
+  "files_processed": 5,
+  "files_with_obsoleted_sessions": 1,
+  "sessions_obsoleted_total": 4,
+  "rows_obsoleted_total": 56,
+  "details": [
+    {
+      "source_file": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\raw_events_ml_ready_v9_claude_noforce__fixed_scenario_only.csv",
+      "obsoleted_file": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\obsoleted data\\story1_fixed_scenario\\raw_events_ml_ready_v9_claude_noforce__fixed_scenario_only__obsoleted_lt24.csv",
+      "obsoleted_sessions": [
+        "s_run_20260411_072051_a_catalyst_000",
+        "s_run_20260411_072432_a_strategist_000",
+        "s_run_20260411_073243_a_catalyst_000",
+        "s_run_20260411_213627_a_mediator_002"
+      ],
+      "obsoleted_session_count": 4,
+      "obsoleted_rows": 56,
+      "kept_rows": 96
+    }
+  ]
+}

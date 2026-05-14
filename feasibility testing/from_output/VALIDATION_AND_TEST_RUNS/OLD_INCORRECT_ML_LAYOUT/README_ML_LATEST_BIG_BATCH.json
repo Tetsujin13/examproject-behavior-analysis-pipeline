@@ -1,0 +1,23 @@
+{
+  "story1_fixed_scenario_latest_big_batch.csv": {
+    "rows": 152,
+    "unique_sessions": 8,
+    "scenario_rows": {
+      "fixed_scenario": 152
+    }
+  },
+  "story2_scenario_project_latest_big_batch.csv": {
+    "rows": 360,
+    "unique_sessions": 15,
+    "scenario_rows": {
+      "scenario_project": 360
+    }
+  },
+  "story3_scenario_game_latest_big_batch.csv": {
+    "rows": 1728,
+    "unique_sessions": 9,
+    "scenario_rows": {
+      "scenario_game": 1728
+    }
+  }
+}

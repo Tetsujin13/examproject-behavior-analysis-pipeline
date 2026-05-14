@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.idea/workspace.xml
+.idea/
+.pytest_cache/
+data/raw/
+data/processed/
+data/models/
+data/reports/
+data/plots/
+data_pipeline/data/models/
+data_pipeline/data/processed/
+data_pipeline/data/reports/
+data_pipeline/data/plots/
+
+# Environment variables (NEVER commit API keys!)
+.env
+.env.local

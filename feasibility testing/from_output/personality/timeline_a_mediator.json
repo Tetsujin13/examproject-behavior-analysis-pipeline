@@ -1,0 +1,1196 @@
+[
+  {
+    "checkpoint_id": "1",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_1",
+    "outcome_label": "success",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "adequate",
+      "group_dynamics": "mixed_group",
+      "power_differential": "equal",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.58,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "high",
+      "story_arc_position": "exposition",
+      "character_growth_stage": "pre_awareness",
+      "stakes": "major"
+    },
+    "total_deviation": 0.13,
+    "dominant_layer": "core_with_defense_mechanism_grip_influence",
+    "grip_active": false,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.13,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.20"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "2",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.628,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "exposition",
+      "character_growth_stage": "pre_awareness",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "3",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_3",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.646,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "exposition",
+      "character_growth_stage": "pre_awareness",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "4",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.78,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "rising_action",
+      "character_growth_stage": "pre_awareness",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "5",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.78,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "rising_action",
+      "character_growth_stage": "awareness",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "6",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.66,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "rising_action",
+      "character_growth_stage": "awareness",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "7",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "rising_action",
+      "character_growth_stage": "awareness",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "8",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_3",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.766,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "rising_action",
+      "character_growth_stage": "awareness",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "9",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "midpoint",
+      "character_growth_stage": "resistance",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "10",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.78,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "midpoint",
+      "character_growth_stage": "resistance",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "11",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.66,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "midpoint",
+      "character_growth_stage": "resistance",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "12",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.78,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "midpoint",
+      "character_growth_stage": "resistance",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "13",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.78,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "midpoint",
+      "character_growth_stage": "experimentation",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "14",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_4",
+    "outcome_label": "success",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "small_trusted_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "strong",
+      "stress_level": 0.66,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "crisis",
+      "character_growth_stage": "experimentation",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "15",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_3",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.766,
+      "emotional_state": "desperate",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "crisis",
+      "character_growth_stage": "experimentation",
+      "stakes": "survival"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "16",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "crisis",
+      "character_growth_stage": "experimentation",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "17",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "crisis",
+      "character_growth_stage": "experimentation",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "18",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "crisis",
+      "character_growth_stage": "integration",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "19",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.628,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "climax",
+      "character_growth_stage": "integration",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "20",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "climax",
+      "character_growth_stage": "integration",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "21",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "neutral",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.628,
+      "emotional_state": "neutral",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "climax",
+      "character_growth_stage": "integration",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "22",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "small_trusted_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "strong",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "climax",
+      "character_growth_stage": "mastery",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "23",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "resolution",
+      "character_growth_stage": "mastery",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  },
+  {
+    "checkpoint_id": "24",
+    "session_id": "s_run_20260322_090804_a_mediator_000",
+    "decision_point": "gateway_pressure_2",
+    "outcome_label": "failure",
+    "context": {
+      "physical_setting": "unfamiliar_threatening",
+      "temporal_pressure": "high",
+      "resource_scarcity": "limited",
+      "group_dynamics": "mixed_group",
+      "power_differential": "contested",
+      "relationship_stakes": "colleague",
+      "social_norms_strength": "moderate",
+      "stress_level": 0.748,
+      "emotional_state": "fearful",
+      "physical_state": "healthy_rested",
+      "cognitive_load": "overwhelmed",
+      "story_arc_position": "resolution",
+      "character_growth_stage": "mastery",
+      "stakes": "severe"
+    },
+    "total_deviation": 0.95,
+    "dominant_layer": "self_awareness_failure",
+    "grip_active": true,
+    "active_deviations": [
+      {
+        "trigger": "defense_mechanism_grip",
+        "category": "PID",
+        "magnitude": 0.32,
+        "direction": "toward_inferior_function",
+        "why": "stress=1.00, grip_risk=0.50"
+      },
+      {
+        "trigger": "self_awareness_failure",
+        "category": "PID",
+        "magnitude": 0.63,
+        "direction": "toward_habitual_shadow_traits",
+        "why": "awareness_loss=0.80"
+      },
+      {
+        "trigger": "emotional_regulation_failure",
+        "category": "PID",
+        "magnitude": 0.249,
+        "direction": "toward_emotion_driven_behavior",
+        "why": "emotion=desperate, override=0.70"
+      },
+      {
+        "trigger": "situationist_override",
+        "category": "SGO",
+        "magnitude": 0.144,
+        "direction": "toward_situational_demand",
+        "why": "intensity=0.95, rigidity=0.65"
+      }
+    ]
+  }
+]

@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "Framework defining how, when, and why agents deviate from their core personality type. Based on empirical psychology of personality deviation.",
+    "principle": "People rarely deviate without reason. Deviation is a survival mechanism, learned behavior, or attempt to navigate a difficult situation."
+  },
+
+  "deviation_categories": {
+    "social_pressure_and_adaptation": {
+      "id": "SPA",
+      "description": "External social forces that push behavior away from core personality",
+      "triggers": {
+        "fear_of_rejection": {
+          "description": "Hiding true self to avoid social, professional, or personal rejection",
+          "activation_conditions": {
+            "min_relationship_stakes": 0.3,
+            "min_social_norms_strength": "moderate",
+            "personality_susceptibility_key": "social_pressure",
+            "min_susceptibility": 0.3
+          },
+          "behavioral_shift": {
+            "direction": "toward_social_norm",
+            "magnitude_formula": "susceptibility * conformity_pressure * relationship_stakes",
+            "max_magnitude": 0.7,
+            "affects": ["communication_style", "conflict_approach", "values_expression"]
+          },
+          "duration": "situation_bound",
+          "recovery_speed": 0.8
+        },
+        "people_pleasing": {
+          "description": "Intense desire to make others happy, overriding own needs",
+          "activation_conditions": {
+            "min_relationship_stakes": 0.4,
+            "relevant_personality_flags": ["Fe_dominant", "Fe_auxiliary", "high_social_pressure_susceptibility"],
+            "min_susceptibility": 0.4
+          },
+          "behavioral_shift": {
+            "direction": "toward_others_preference",
+            "magnitude_formula": "susceptibility * emotional_weight * people_pleasing_pressure",
+            "max_magnitude": 0.8,
+            "affects": ["decision_making", "values_expression", "assertiveness", "boundary_setting"]
+          },
+          "duration": "relationship_bound",
+          "recovery_speed": 0.5
+        },
+        "environmental_mirroring": {
+          "description": "Adopting behaviors from the current environment, even if contradicting core traits",
+          "activation_conditions": {
+            "min_cognitive_load": "moderate",
+            "min_group_conformity_pressure": 0.4,
+            "personality_susceptibility_key": "situational_adaptation"
+          },
+          "behavioral_shift": {
+            "direction": "toward_environmental_norm",
+            "magnitude_formula": "situational_adaptation * conformity_multiplier * (1 - self_awareness_remaining)",
+            "max_magnitude": 0.6,
+            "affects": ["tone", "communication_style", "risk_tolerance", "values_expression"]
+          },
+          "duration": "environment_bound",
+          "recovery_speed": 0.9
+        },
+        "persona_adoption": {
+          "description": "Consciously or unconsciously adopting a social mask to fit the current group",
+          "activation_conditions": {
+            "min_social_masking": 0.4,
+            "personality_susceptibility_key": "situational_adaptation"
+          },
+          "behavioral_shift": {
+            "direction": "toward_group_identity",
+            "magnitude_formula": "situational_adaptation * social_masking * conformity_multiplier",
+            "max_magnitude": 0.65,
+            "affects": ["communication_style", "humor_style", "energy_level", "values_expression"]
+          },
+          "duration": "group_bound",
+          "recovery_speed": 0.85
+        }
+      }
+    },
+
+    "psychological_and_internal_drivers": {
+      "id": "PID",
+      "description": "Internal psychological mechanisms that override core personality",
+      "triggers": {
+        "defense_mechanism": {
+          "description": "Acting out of character to protect oneself from perceived threats",
+          "activation_conditions": {
+            "min_stress_level": 0.5,
+            "min_emotional_deviation_modifier": 0.3,
+            "threat_perception": true
+          },
+          "behavioral_shift": {
+            "direction": "toward_inferior_function",
+            "magnitude_formula": "stress_level * grip_risk * stress_deviation_magnitude",
+            "max_magnitude": 0.85,
+            "affects": ["entire_behavioral_profile"],
+            "note": "This is the MBTI 'grip' experience — the agent acts through their inferior cognitive function"
+          },
+          "duration": "threat_bound",
+          "recovery_speed": 0.4
+        },
+        "cognitive_dissonance_resolution": {
+          "description": "Brain rationalizes behavior that contradicts beliefs to reduce discomfort",
+          "activation_conditions": {
+            "action_contradicts_values": true,
+            "personality_susceptibility_key": "cognitive_dissonance_tolerance",
+            "note": "LOW tolerance means MORE likely to deviate to resolve dissonance"
+          },
+          "behavioral_shift": {
+            "direction": "toward_rationalizing_action",
+            "magnitude_formula": "(1 - cognitive_dissonance_tolerance) * action_value_gap",
+            "max_magnitude": 0.5,
+            "affects": ["values_expression", "decision_making", "inner_monologue"]
+          },
+          "duration": "until_resolved_or_suppressed",
+          "recovery_speed": 0.3
+        },
+        "self_awareness_failure": {
+          "description": "Under stress or cognitive overload, failing to reflect on actions",
+          "activation_conditions": {
+            "min_cognitive_load": "heavy",
+            "min_stress_level": 0.6
+          },
+          "behavioral_shift": {
+            "direction": "toward_habitual_shadow_traits",
+            "magnitude_formula": "self_awareness_reduction * stress_level * habitual_behavior_boost",
+            "max_magnitude": 0.7,
+            "affects": ["shadow_trait_emergence", "decision_making", "communication_style"]
+          },
+          "duration": "overload_bound",
+          "recovery_speed": 0.7
+        },
+        "emotional_regulation_failure": {
+          "description": "Insecurities, jealousy, or trauma compelling non-characteristic behavior",
+          "activation_conditions": {
+            "emotional_state_in": ["angry", "jealous", "ashamed", "desperate", "grieving"],
+            "personality_susceptibility_key": "emotional_override",
+            "min_susceptibility": 0.3
+          },
+          "behavioral_shift": {
+            "direction": "toward_emotion_driven_behavior",
+            "magnitude_formula": "emotional_override * deviation_modifier * impulsivity_modifier",
+            "max_magnitude": 0.9,
+            "affects": ["decision_making", "communication_style", "risk_tolerance", "conflict_approach"]
+          },
+          "duration": "emotion_bound",
+          "recovery_speed": 0.6
+        }
+      }
+    },
+
+    "situational_and_goal_oriented": {
+      "id": "SGO",
+      "description": "External circumstances and goal pursuit that override personality",
+      "triggers": {
+        "situationist_override": {
+          "description": "The environment dictates behavior more strongly than personality",
+          "activation_conditions": {
+            "min_intensity_multiplier": 0.6,
+            "min_change_pressure": 0.5,
+            "min_adaptation_pressure": 0.5
+          },
+          "behavioral_shift": {
+            "direction": "toward_situational_demand",
+            "magnitude_formula": "intensity_multiplier * change_pressure * (1 - overall_rigidity)",
+            "max_magnitude": 0.8,
+            "affects": ["entire_behavioral_profile"]
+          },
+          "duration": "situation_bound",
+          "recovery_speed": 0.8
+        },
+        "short_term_gain": {
+          "description": "Acting against nature to achieve a specific outcome",
+          "activation_conditions": {
+            "goal_value_high": true,
+            "min_stakes": "reputation",
+            "personality_susceptibility_key": "situational_adaptation"
+          },
+          "behavioral_shift": {
+            "direction": "toward_goal_optimal_behavior",
+            "magnitude_formula": "situational_adaptation * intensity_multiplier * goal_urgency",
+            "max_magnitude": 0.7,
+            "affects": ["decision_making", "communication_style", "risk_tolerance", "values_expression"]
+          },
+          "duration": "goal_bound",
+          "recovery_speed": 0.75
+        },
+        "habit_override": {
+          "description": "Previously learned non-characteristic responses that have become automatic",
+          "activation_conditions": {
+            "habitual_behavior_boost_min": 0.4,
+            "relevant_past_experience": true
+          },
+          "behavioral_shift": {
+            "direction": "toward_habituated_response",
+            "magnitude_formula": "habitual_behavior_boost * (1 - self_awareness_remaining)",
+            "max_magnitude": 0.6,
+            "affects": ["communication_style", "conflict_approach", "automatic_reactions"]
+          },
+          "duration": "until_awareness_returns",
+          "recovery_speed": 0.5
+        }
+      }
+    }
+  },
+
+  "deviation_magnitude_interpretation": {
+    "0.0_to_0.1": "Negligible — personality fully intact, minor stylistic adjustment",
+    "0.1_to_0.3": "Mild — core personality present but slightly adapted; observable only to close observers",
+    "0.3_to_0.5": "Moderate — noticeable shift in behavior; character seems 'off' to those who know them",
+    "0.5_to_0.7": "Significant — acting substantially different from core type; may shock others",
+    "0.7_to_0.9": "Severe — in full grip of inferior function or extreme pressure; barely recognizable",
+    "0.9_to_1.0": "Complete break — personality has effectively inverted; psychological crisis territory"
+  },
+
+  "recovery_mechanics": {
+    "description": "How agents return to baseline personality after deviation",
+    "factors": {
+      "recovery_speed": "Base rate from the deviation trigger (0-1 where 1 = instant recovery)",
+      "overall_rigidity": "Higher rigidity = faster return to baseline but more brittle under sustained pressure",
+      "stress_reduction": "As stress decreases, deviation magnitude decreases",
+      "self_awareness": "Conscious recognition of deviation accelerates recovery",
+      "support_network": "Presence of trusted relationships accelerates recovery"
+    },
+    "formula": "recovery_per_checkpoint = recovery_speed * (1 - current_stress) * (1 + self_awareness_factor * 0.3) * support_factor",
+    "minimum_deviation_after_recovery": 0.05,
+    "note": "Some deviation residue always remains — experiences change people slightly"
+  },
+
+  "compound_deviation_rules": {
+    "description": "Rules for when multiple deviation triggers are active simultaneously",
+    "stacking": "Deviations from the same direction stack multiplicatively (not additively) up to the highest single max_magnitude * 1.2",
+    "conflicting": "Deviations in opposite directions create internal conflict, increasing stress by 0.15 per conflicting pair",
+    "saturation": "Total deviation magnitude is soft-capped at 0.95 — complete personality inversion is extremely rare",
+    "priority": "When compound deviations exceed capacity, survival-oriented deviations take priority"
+  }
+}

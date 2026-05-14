@@ -1,0 +1,51 @@
+{
+  "session_summary": {
+    "total_turns": 4,
+    "dm_turns": 2,
+    "player_turns": 2
+  },
+  "dm_evaluation": {
+    "overall_score": 7.8,
+    "dimension_scores": {
+      "emotional_resonance": 8,
+      "voice_consistency": 7
+    },
+    "strongest_moment": {
+      "quote": "The torch guttered in the rain.",
+      "reason": "Strong sensory grounding."
+    },
+    "weakest_moment": {
+      "quote": "You continue onward.",
+      "reason": "Generic and flat."
+    },
+    "suggested_rewrite": "You push on, boots sinking in cold mud as thunder rolls behind you.",
+    "coaching_notes": [
+      "Increase sensory detail",
+      "Vary sentence rhythm"
+    ],
+    "prompt_improvement_suggestions": [
+      "Ask for concrete stakes each turn"
+    ]
+  },
+  "player_evaluation": {
+    "overall_human_score": 6.9,
+    "dimension_scores": {
+      "imperfection_naturalness": 7,
+      "emotional_reactivity": 6
+    },
+    "most_human_moment": {
+      "quote": "Wait, that seems like a trap.",
+      "reason": "Natural hesitation."
+    },
+    "least_human_moment": {
+      "quote": "I will now optimize my route.",
+      "reason": "Overly robotic phrasing."
+    },
+    "coaching_notes": [
+      "Use more spontaneous phrasing"
+    ],
+    "prompt_improvement_suggestions": [
+      "Allow short uncertain responses"
+    ]
+  }
+}

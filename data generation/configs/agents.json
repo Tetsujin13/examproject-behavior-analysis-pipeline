@@ -1,0 +1,354 @@
+[
+    {
+        "agent_id":  "a_mediator",
+        "archetype":  "mediator",
+        "traits":  {
+                       "bravery":  0.55,
+                       "caution":  0.72,
+                       "cooperation":  0.85,
+                       "curiosity":  0.68,
+                       "discipline":  0.6,
+                       "deception":  0.25
+                   },
+        "dnd5e_stats":  {
+                            "STR":  10,
+                            "WIS":  15,
+                            "CHA":  16,
+                            "primary_skills":  [
+                                                   "Persuasion",
+                                                   "Insight",
+                                                   "Perception"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  1,
+                                              "WIS":  2,
+                                              "CHA":  3,
+                                              "CON":  1,
+                                              "STR":  0,
+                                              "INT":  2
+                                          },
+                            "weak_skills":  [
+                                                "Athletics",
+                                                "Intimidation",
+                                                "Stealth"
+                                            ],
+                            "CON":  13,
+                            "DEX":  12,
+                            "INT":  14,
+                            "reasoning_depth":  "deep_moderate",
+                            "secondary_skills":  [
+                                                     "Deception",
+                                                     "Performance",
+                                                     "Investigation"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_enforcer",
+        "archetype":  "enforcer",
+        "traits":  {
+                       "bravery":  0.85,
+                       "caution":  0.35,
+                       "cooperation":  0.4,
+                       "curiosity":  0.3,
+                       "discipline":  0.8,
+                       "deception":  0.2
+                   },
+        "dnd5e_stats":  {
+                            "STR":  15,
+                            "WIS":  12,
+                            "CHA":  10,
+                            "primary_skills":  [
+                                                   "Athletics",
+                                                   "Intimidation",
+                                                   "Endurance"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  0,
+                                              "WIS":  1,
+                                              "CHA":  0,
+                                              "CON":  2,
+                                              "STR":  2,
+                                              "INT":  1
+                                          },
+                            "weak_skills":  [
+                                                "Deception",
+                                                "Stealth",
+                                                "Sleight of Hand"
+                                            ],
+                            "CON":  14,
+                            "DEX":  10,
+                            "INT":  13,
+                            "reasoning_depth":  "moderate",
+                            "secondary_skills":  [
+                                                     "Persuasion",
+                                                     "Investigation",
+                                                     "Perception"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_strategist",
+        "archetype":  "strategist",
+        "traits":  {
+                       "bravery":  0.6,
+                       "caution":  0.78,
+                       "cooperation":  0.35,
+                       "curiosity":  0.82,
+                       "discipline":  0.75,
+                       "deception":  0.4
+                   },
+        "dnd5e_stats":  {
+                            "STR":  8,
+                            "WIS":  15,
+                            "CHA":  10,
+                            "primary_skills":  [
+                                                   "Investigation",
+                                                   "Perception",
+                                                   "Stealth"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  2,
+                                              "WIS":  2,
+                                              "CHA":  0,
+                                              "CON":  1,
+                                              "STR":  -1,
+                                              "INT":  3
+                                          },
+                            "weak_skills":  [
+                                                "Athletics",
+                                                "Intimidation",
+                                                "Persuasion"
+                                            ],
+                            "CON":  12,
+                            "DEX":  14,
+                            "INT":  16,
+                            "reasoning_depth":  "deep",
+                            "secondary_skills":  [
+                                                     "Insight",
+                                                     "Deception",
+                                                     "Acrobatics"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_catalyst",
+        "archetype":  "catalyst",
+        "traits":  {
+                       "bravery":  0.88,
+                       "caution":  0.22,
+                       "cooperation":  0.7,
+                       "curiosity":  0.75,
+                       "discipline":  0.3,
+                       "deception":  0.35
+                   },
+        "dnd5e_stats":  {
+                            "STR":  13,
+                            "WIS":  14,
+                            "CHA":  15,
+                            "primary_skills":  [
+                                                   "Acrobatics",
+                                                   "Perception",
+                                                   "Persuasion"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  3,
+                                              "WIS":  2,
+                                              "CHA":  2,
+                                              "CON":  1,
+                                              "STR":  1,
+                                              "INT":  -1
+                                          },
+                            "weak_skills":  [
+                                                "Investigation",
+                                                "Athletics",
+                                                "Endurance"
+                                            ],
+                            "CON":  12,
+                            "DEX":  16,
+                            "INT":  8,
+                            "reasoning_depth":  "shallow",
+                            "secondary_skills":  [
+                                                     "Deception",
+                                                     "Sleight of Hand",
+                                                     "Performance"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_advocate",
+        "archetype":  "advocate",
+        "traits":  {
+                       "bravery":  0.62,
+                       "caution":  0.58,
+                       "cooperation":  0.72,
+                       "curiosity":  0.7,
+                       "discipline":  0.45,
+                       "deception":  0.18
+                   },
+        "dnd5e_stats":  {
+                            "STR":  10,
+                            "WIS":  16,
+                            "CHA":  13,
+                            "primary_skills":  [
+                                                   "Insight",
+                                                   "Perception",
+                                                   "Persuasion"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  1,
+                                              "WIS":  3,
+                                              "CHA":  1,
+                                              "CON":  0,
+                                              "STR":  0,
+                                              "INT":  1
+                                          },
+                            "weak_skills":  [
+                                                "Intimidation",
+                                                "Deception",
+                                                "Stealth"
+                                            ],
+                            "CON":  10,
+                            "DEX":  12,
+                            "INT":  13,
+                            "reasoning_depth":  "moderate",
+                            "secondary_skills":  [
+                                                     "Investigation",
+                                                     "Performance",
+                                                     "Medicine"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_operator",
+        "archetype":  "operator",
+        "traits":  {
+                       "bravery":  0.7,
+                       "caution":  0.55,
+                       "cooperation":  0.3,
+                       "curiosity":  0.72,
+                       "discipline":  0.78,
+                       "deception":  0.38
+                   },
+        "dnd5e_stats":  {
+                            "STR":  14,
+                            "WIS":  12,
+                            "CHA":  8,
+                            "primary_skills":  [
+                                                   "Investigation",
+                                                   "Stealth",
+                                                   "Sleight of Hand"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  2,
+                                              "WIS":  1,
+                                              "CHA":  -1,
+                                              "CON":  1,
+                                              "STR":  2,
+                                              "INT":  3
+                                          },
+                            "weak_skills":  [
+                                                "Persuasion",
+                                                "Performance",
+                                                "Intimidation"
+                                            ],
+                            "CON":  13,
+                            "DEX":  15,
+                            "INT":  16,
+                            "reasoning_depth":  "deep",
+                            "secondary_skills":  [
+                                                     "Athletics",
+                                                     "Perception",
+                                                     "Acrobatics"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_connector",
+        "archetype":  "connector",
+        "traits":  {
+                       "bravery":  0.72,
+                       "caution":  0.28,
+                       "cooperation":  0.8,
+                       "curiosity":  0.9,
+                       "discipline":  0.28,
+                       "deception":  0.42
+                   },
+        "dnd5e_stats":  {
+                            "STR":  8,
+                            "WIS":  10,
+                            "CHA":  16,
+                            "primary_skills":  [
+                                                   "Persuasion",
+                                                   "Performance",
+                                                   "Deception"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  1,
+                                              "WIS":  0,
+                                              "CHA":  3,
+                                              "CON":  0,
+                                              "STR":  -1,
+                                              "INT":  2
+                                          },
+                            "weak_skills":  [
+                                                "Athletics",
+                                                "Intimidation",
+                                                "Endurance"
+                                            ],
+                            "CON":  10,
+                            "DEX":  13,
+                            "INT":  14,
+                            "reasoning_depth":  "deep_moderate",
+                            "secondary_skills":  [
+                                                     "Investigation",
+                                                     "Acrobatics",
+                                                     "Insight"
+                                                 ]
+                        }
+    },
+    {
+        "agent_id":  "a_steward",
+        "archetype":  "steward",
+        "traits":  {
+                       "bravery":  0.4,
+                       "caution":  0.8,
+                       "cooperation":  0.82,
+                       "curiosity":  0.45,
+                       "discipline":  0.7,
+                       "deception":  0.12
+                   },
+        "dnd5e_stats":  {
+                            "STR":  10,
+                            "WIS":  16,
+                            "CHA":  13,
+                            "primary_skills":  [
+                                                   "Perception",
+                                                   "Insight",
+                                                   "Medicine"
+                                               ],
+                            "modifiers":  {
+                                              "DEX":  1,
+                                              "WIS":  3,
+                                              "CHA":  1,
+                                              "CON":  2,
+                                              "STR":  0,
+                                              "INT":  1
+                                          },
+                            "weak_skills":  [
+                                                "Intimidation",
+                                                "Deception",
+                                                "Stealth"
+                                            ],
+                            "CON":  15,
+                            "DEX":  12,
+                            "INT":  12,
+                            "reasoning_depth":  "moderate",
+                            "secondary_skills":  [
+                                                     "Persuasion",
+                                                     "Investigation",
+                                                     "Endurance"
+                                                 ]
+                        }
+    }
+]

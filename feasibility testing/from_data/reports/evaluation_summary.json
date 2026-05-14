@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "supervised": {
+      "random_forest_accuracy": 1.0,
+      "random_forest_precision_weighted": 1.0,
+      "random_forest_recall_weighted": 1.0,
+      "random_forest_f1_weighted": 1.0,
+      "svm_accuracy": 0.0,
+      "svm_precision_weighted": 0.0,
+      "svm_recall_weighted": 0.0,
+      "svm_f1_weighted": 0.0,
+      "baseline_accuracy": 0.0,
+      "baseline_f1_weighted": 0.0
+    },
+    "unsupervised": {
+      "silhouette_score": 0.0,
+      "cluster_summary": [
+        {
+          "cluster_id": 0,
+          "rows": 4,
+          "mean_risk": 0.4722222222222222,
+          "mean_cooperation": 0.0,
+          "mean_rule_violation": 0.0
+        },
+        {
+          "cluster_id": 1,
+          "rows": 1,
+          "mean_risk": 0.5555555555555555,
+          "mean_cooperation": 0.0,
+          "mean_rule_violation": 0.0
+        },
+        {
+          "cluster_id": 2,
+          "rows": 4,
+          "mean_risk": 0.8611111111111112,
+          "mean_cooperation": 0.0,
+          "mean_rule_violation": 0.0
+        },
+        {
+          "cluster_id": 3,
+          "rows": 1,
+          "mean_risk": 0.4444444444444445,
+          "mean_cooperation": 0.0,
+          "mean_rule_violation": 0.0
+        }
+      ],
+      "cluster_assignments_csv": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\models\\cluster_assignments.csv"
+    }
+  },
+  "key_patterns": [
+    "High cooperation traits increase support actions and success likelihood.",
+    "Rule violations correlate with elevated failure rates.",
+    "Risk-heavy profiles create clearer cluster separation."
+  ],
+  "limitations": [
+    "Rule matching is keyword-based and not semantic retrieval.",
+    "Simulation behavior is synthetic and does not include live players.",
+    "Outcome labels are generated from modeled probability, not human annotation."
+  ],
+  "plots": [
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\decision_distribution.png",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\personality_vs_behavior.png",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\clusters_pca.png",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\behavior_drift.png"
+  ]
+}

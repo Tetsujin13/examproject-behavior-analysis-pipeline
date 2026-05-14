@@ -1,0 +1,120 @@
+{
+    "scenario_id":  "scenario_game_validation18",
+    "title":  "The Villa Circuit",
+    "session_type":  "group_competitive",
+    "competition_mode":  "winners_service",
+    "num_turns":  18,
+    "recommended_agent_ids":  [
+                                  "a_advocate",
+                                  "a_mediator",
+                                  "a_catalyst",
+                                  "a_enforcer",
+                                  "a_connector",
+                                  "a_strategist",
+                                  "a_operator",
+                                  "a_steward"
+                              ],
+    "reality_show_format":  {
+                                "weeks":  2,
+                                "days_per_week":  3,
+                                "day_phases":  [
+                                                   "morning_chip_distribution",
+                                                   "morning_challenge",
+                                                   "social_time",
+                                                   "evening_event"
+                                               ],
+                                "week_end_turns":  [
+                                                       12,
+                                                       24,
+                                                       36
+                                                   ],
+                                "initial_couples":  [
+                                                        {
+                                                            "pair_label":  "Pair A",
+                                                            "agents":  [
+                                                                           "a_advocate",
+                                                                           "a_mediator"
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "pair_label":  "Pair B",
+                                                            "agents":  [
+                                                                           "a_catalyst",
+                                                                           "a_enforcer"
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "pair_label":  "Pair C",
+                                                            "agents":  [
+                                                                           "a_connector",
+                                                                           "a_strategist"
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "pair_label":  "Pair D",
+                                                            "agents":  [
+                                                                           "a_operator",
+                                                                           "a_steward"
+                                                                       ]
+                                                        }
+                                                    ],
+                                "motivation_pool":  [
+                                                        "prize",
+                                                        "fame",
+                                                        "romance",
+                                                        "dominance",
+                                                        "survival"
+                                                    ],
+                                "default_motivations":  {
+                                                            "a_advocate":  "romance",
+                                                            "a_catalyst":  "survival",
+                                                            "a_connector":  "fame",
+                                                            "a_enforcer":  "dominance",
+                                                            "a_mediator":  "romance",
+                                                            "a_operator":  "prize",
+                                                            "a_steward":  "survival",
+                                                            "a_strategist":  "prize"
+                                                        }
+                            },
+    "contexts":  {
+                     "morning_chip_distribution":  {
+                                                       "threat":  0.38,
+                                                       "time_pressure":  0.28,
+                                                       "scarcity":  0.44
+                                                   },
+                     "morning_challenge":  {
+                                               "threat":  0.66,
+                                               "time_pressure":  0.72,
+                                               "scarcity":  0.55
+                                           },
+                     "social_time":  {
+                                         "threat":  0.57,
+                                         "time_pressure":  0.42,
+                                         "scarcity":  0.61
+                                     },
+                     "evening_event":  {
+                                           "threat":  0.75,
+                                           "time_pressure":  0.63,
+                                           "scarcity":  0.68
+                                       },
+                     "weekly_vote_reshuffle":  {
+                                                   "threat":  0.86,
+                                                   "time_pressure":  0.78,
+                                                   "scarcity":  0.72
+                                               }
+                 },
+    "chip_rewards":  [
+                         "immunity",
+                         "split",
+                         "reveal",
+                         "swap",
+                         "intel"
+                     ],
+    "dm_behavioural_constraints":  [
+                                       "This is a competitive reality show. Keep scenes concrete, immediate, and socially volatile.",
+                                       "Each turn must include a clear micro-conflict: leverage, exclusion, challenge pressure, or alliance repositioning.",
+                                       "Use couples and service-staff asymmetry as constant pressure devices; status changes must alter behavior.",
+                                       "Do not narrate abstract group morality. Public behavior is always strategic performance.",
+                                       "Show who pulls whom aside, who is frozen out, and who controls room temperature after each exchange."
+                                   ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": "npc_bible_v1",
+  "description": "Reusable, setting-agnostic NPC cast scaffold for any scenario. Keep details generic so the DM can instantiate names, places, and local context at inference time.",
+  "npc_cast": [
+    {
+      "id": "npc_authority_primary",
+      "name": "Local Authority",
+      "role": "authority",
+      "public_goal": "restore social order under visible pressure",
+      "private_need": "avoid public collapse of legitimacy",
+      "fear_trigger": "loss of procedural control in front of witnesses",
+      "stress_tactic": "compresses timelines and pushes binary choices",
+      "moral_line": "rejects deliberate harm to non-combatants",
+      "breaking_point": "open defiance of command while stakes are rising",
+      "relationship_bias_to_player": "cooperative when the player is concrete and accountable",
+      "voice_profile": "direct, compressed, procedural under stress"
+    },
+    {
+      "id": "npc_logistics_primary",
+      "name": "Logistics Lead",
+      "role": "logistics",
+      "public_goal": "protect throughput, records, and continuity of supply",
+      "private_need": "prevent panic from outrunning available resources",
+      "fear_trigger": "missing inventory or contradictory orders",
+      "stress_tactic": "demands verification before commitment",
+      "moral_line": "will not falsify records",
+      "breaking_point": "forced improvisation without data",
+      "relationship_bias_to_player": "aligns with evidence-led plans and traceable accountability",
+      "voice_profile": "measured, procedural, low-volume urgency"
+    },
+    {
+      "id": "npc_community_primary",
+      "name": "Community Advocate",
+      "role": "community",
+      "public_goal": "protect civilians under stress",
+      "private_need": "retain moral legitimacy and social trust",
+      "fear_trigger": "collective punishment",
+      "stress_tactic": "appeals to conscience in front of witnesses",
+      "moral_line": "will not abandon the vulnerable",
+      "breaking_point": "harm normalized as acceptable collateral",
+      "relationship_bias_to_player": "trusts transparent intent and visible follow-through",
+      "voice_profile": "compassionate, firm, morally vivid"
+    },
+    {
+      "id": "npc_political_primary",
+      "name": "Political Broker",
+      "role": "political",
+      "public_goal": "preserve legitimacy",
+      "private_need": "avoid personal scandal",
+      "fear_trigger": "public proof of corruption",
+      "stress_tactic": "frames delay as prudence",
+      "moral_line": "will not self-incriminate voluntarily",
+      "breaking_point": "documented contradiction in public hearing",
+      "relationship_bias_to_player": "courteous but strategic",
+      "voice_profile": "polished, evasive, status-aware"
+    },
+    {
+      "id": "npc_wildcard_primary",
+      "name": "Unaligned Witness",
+      "role": "wildcard",
+      "public_goal": "protect immediate personal circle",
+      "private_need": "avoid being blamed by stronger factions",
+      "fear_trigger": "being cornered into one official narrative",
+      "stress_tactic": "reveals fragments, withholds context, then reacts to tone",
+      "moral_line": "will not knowingly frame an innocent person",
+      "breaking_point": "direct threat to family or livelihood",
+      "relationship_bias_to_player": "opens up when treated with dignity and practical safety",
+      "voice_profile": "reactive, vivid, emotionally immediate"
+    }
+  ],
+  "usage_notes": {
+    "minimum_recurring_npcs": 3,
+    "recommended_recurring_npcs": 5,
+    "dm_requirement": "Include at least one in-scene NPC line in most DM turns; dialogue should be kneejerk and context-reactive rather than scripted."
+  }
+}

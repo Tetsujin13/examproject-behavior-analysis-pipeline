@@ -1,0 +1,614 @@
+{
+  "rf": {
+    "accuracy_with_personality": 0.9967447916666666,
+    "accuracy_without_personality": 0.99609375,
+    "classification_report_with": {
+      "attack": {
+        "precision": 0.9838709677419355,
+        "recall": 1.0,
+        "f1-score": 0.991869918699187,
+        "support": 61.0
+      },
+      "deceive": {
+        "precision": 0.9846153846153847,
+        "recall": 1.0,
+        "f1-score": 0.9922480620155039,
+        "support": 64.0
+      },
+      "defend": {
+        "precision": 1.0,
+        "recall": 0.9871794871794872,
+        "f1-score": 0.9935483870967742,
+        "support": 78.0
+      },
+      "investigate": {
+        "precision": 0.9985401459854014,
+        "recall": 0.9985401459854014,
+        "f1-score": 0.9985401459854014,
+        "support": 685.0
+      },
+      "retreat": {
+        "precision": 0.9882352941176471,
+        "recall": 0.9882352941176471,
+        "f1-score": 0.9882352941176471,
+        "support": 85.0
+      },
+      "support": {
+        "precision": 0.998220640569395,
+        "recall": 0.9964476021314387,
+        "f1-score": 0.9973333333333333,
+        "support": 563.0
+      },
+      "accuracy": 0.9967447916666666,
+      "macro avg": {
+        "precision": 0.9922470721716272,
+        "recall": 0.9950670882356625,
+        "f1-score": 0.9936291902079745,
+        "support": 1536.0
+      },
+      "weighted avg": {
+        "precision": 0.9967641499272214,
+        "recall": 0.9967447916666666,
+        "f1-score": 0.9967469934048552,
+        "support": 1536.0
+      }
+    },
+    "classification_report_without": {
+      "attack": {
+        "precision": 0.9838709677419355,
+        "recall": 1.0,
+        "f1-score": 0.991869918699187,
+        "support": 61.0
+      },
+      "deceive": {
+        "precision": 0.9846153846153847,
+        "recall": 1.0,
+        "f1-score": 0.9922480620155039,
+        "support": 64.0
+      },
+      "defend": {
+        "precision": 1.0,
+        "recall": 0.9871794871794872,
+        "f1-score": 0.9935483870967742,
+        "support": 78.0
+      },
+      "investigate": {
+        "precision": 0.9985380116959064,
+        "recall": 0.997080291970803,
+        "f1-score": 0.997808619430241,
+        "support": 685.0
+      },
+      "retreat": {
+        "precision": 0.9882352941176471,
+        "recall": 0.9882352941176471,
+        "f1-score": 0.9882352941176471,
+        "support": 85.0
+      },
+      "support": {
+        "precision": 0.9964476021314387,
+        "recall": 0.9964476021314387,
+        "f1-score": 0.9964476021314387,
+        "support": 563.0
+      },
+      "accuracy": 0.99609375,
+      "macro avg": {
+        "precision": 0.9919512100503854,
+        "recall": 0.9948237792332294,
+        "f1-score": 0.9933596472484653,
+        "support": 1536.0
+      },
+      "weighted avg": {
+        "precision": 0.9961133148823819,
+        "recall": 0.99609375,
+        "f1-score": 0.9960961064537148,
+        "support": 1536.0
+      }
+    },
+    "confusion_matrix_with": [
+      [
+        61,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        77,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        684,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        84,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        561
+      ]
+    ],
+    "feature_importance": {
+      "total_wound_magnitude": 0.06735159033031803,
+      "cognitive_load": 0.06590219341977621,
+      "wound_pressure": 0.06484110710452166,
+      "function_access_gap": 0.04502900622517021,
+      "discipline": 0.04235935277461784,
+      "stress_slope_3": 0.04048318880131748,
+      "stress_level": 0.03978952475953832,
+      "hero_access": 0.03978600704159775,
+      "turns_since_rest": 0.03871290195086943,
+      "session_progress": 0.03816796394431535,
+      "stat_STR": 0.03623546002305787,
+      "rest_deprivation": 0.03558986076038817,
+      "stat_DEX": 0.03516233461670297,
+      "caution": 0.033275880267096034,
+      "curiosity": 0.03320510804074089,
+      "auxiliary_access": 0.026342465698445578,
+      "bravery": 0.02531324257963555,
+      "mod_DEX": 0.024684710292039756,
+      "stat_INT": 0.023839740100219303,
+      "active_wound_count": 0.01914496293871212,
+      "deception": 0.018297822827947854,
+      "is_introvert": 0.018040332641262077,
+      "mod_CON": 0.017674221865057523,
+      "mod_STR": 0.016120302450602156,
+      "mod_INT": 0.014962923254739377,
+      "mod_WIS": 0.014924022504897874,
+      "stat_WIS": 0.014661115932420218,
+      "cooperation": 0.014353179296852024,
+      "mod_CHA": 0.01426990111386418,
+      "stat_CHA": 0.013392009981171323,
+      "shadow_depth": 0.009650127473834728,
+      "stat_CON": 0.009509305348306685,
+      "zone_encoded": 0.006637532387153273,
+      "threat": 0.00656765358285814,
+      "is_judging": 0.006506614344003905,
+      "scarcity": 0.0062935011997203,
+      "time_pressure": 0.0060276522491104455,
+      "is_feeling": 0.005710358905740698,
+      "tertiary_access": 0.003887697569068986,
+      "inferior_access": 0.0031567436686516536,
+      "is_intuitive": 0.0027884084174526675,
+      "hero_hyperactivation_turns": 0.0013519713162033968,
+      "rest_taken": 0.0
+    },
+    "used_features": [
+      "bravery",
+      "caution",
+      "cooperation",
+      "curiosity",
+      "discipline",
+      "deception",
+      "stat_STR",
+      "stat_DEX",
+      "stat_CON",
+      "stat_INT",
+      "stat_WIS",
+      "stat_CHA",
+      "mod_STR",
+      "mod_DEX",
+      "mod_CON",
+      "mod_INT",
+      "mod_WIS",
+      "mod_CHA",
+      "is_introvert",
+      "is_intuitive",
+      "is_feeling",
+      "is_judging",
+      "stress_level",
+      "zone_encoded",
+      "shadow_depth",
+      "hero_access",
+      "auxiliary_access",
+      "tertiary_access",
+      "inferior_access",
+      "cognitive_load",
+      "turns_since_rest",
+      "rest_taken",
+      "active_wound_count",
+      "total_wound_magnitude",
+      "wound_pressure",
+      "threat",
+      "time_pressure",
+      "scarcity",
+      "hero_hyperactivation_turns",
+      "session_progress",
+      "stress_slope_3",
+      "function_access_gap",
+      "rest_deprivation"
+    ],
+    "baseline_features": [
+      "stress_level",
+      "zone_encoded",
+      "shadow_depth",
+      "hero_access",
+      "auxiliary_access",
+      "tertiary_access",
+      "inferior_access",
+      "cognitive_load",
+      "turns_since_rest",
+      "rest_taken",
+      "active_wound_count",
+      "total_wound_magnitude",
+      "wound_pressure",
+      "threat",
+      "time_pressure",
+      "scarcity",
+      "hero_hyperactivation_turns",
+      "session_progress",
+      "stress_slope_3",
+      "function_access_gap",
+      "rest_deprivation"
+    ]
+  },
+  "lr": {
+    "accuracy": 0.9088541666666666,
+    "classification_report": {
+      "0": {
+        "precision": 0.7212389380530974,
+        "recall": 0.9588235294117647,
+        "f1-score": 0.8232323232323232,
+        "support": 340.0
+      },
+      "1": {
+        "precision": 0.9870848708487084,
+        "recall": 0.8946488294314381,
+        "f1-score": 0.9385964912280702,
+        "support": 1196.0
+      },
+      "accuracy": 0.9088541666666666,
+      "macro avg": {
+        "precision": 0.8541619044509029,
+        "recall": 0.9267361794216014,
+        "f1-score": 0.8809144072301966,
+        "support": 1536.0
+      },
+      "weighted avg": {
+        "precision": 0.9282387659330134,
+        "recall": 0.9088541666666666,
+        "f1-score": 0.9130601519581782,
+        "support": 1536.0
+      }
+    },
+    "coefficients": {
+      "rest_deprivation": -7.110746567124077,
+      "stress_level": 4.224272413156252,
+      "zone_encoded": 2.103513210480981,
+      "cognitive_load": 1.4312203375688324,
+      "auxiliary_access": -0.5934843669980825,
+      "scarcity": 0.5463258763887878,
+      "total_wound_magnitude": -0.5065129231325317,
+      "hero_access": -0.44096600219805937,
+      "mod_STR": 0.2493230671224512,
+      "bravery": 0.23124522039554515,
+      "stress_slope_3": 0.21550671782762584,
+      "active_wound_count": 0.15751053689435907,
+      "stat_WIS": 0.11749965911111832,
+      "is_introvert": 0.11353788405404358,
+      "shadow_depth": 0.08123200647261634,
+      "is_intuitive": 0.06715317478345331,
+      "mod_DEX": 0.0268725020617526,
+      "hero_hyperactivation_turns": 0.022515157800368564,
+      "stat_INT": 0.0,
+      "caution": 0.0,
+      "stat_CON": 0.0,
+      "stat_DEX": 0.0,
+      "stat_STR": 0.0,
+      "discipline": 0.0,
+      "deception": 0.0,
+      "curiosity": 0.0,
+      "cooperation": 0.0,
+      "is_feeling": 0.0,
+      "is_judging": 0.0,
+      "mod_WIS": 0.0,
+      "stat_CHA": 0.0,
+      "mod_CON": 0.0,
+      "mod_INT": 0.0,
+      "mod_CHA": 0.0,
+      "tertiary_access": 0.0,
+      "wound_pressure": 0.0,
+      "rest_taken": 0.0,
+      "inferior_access": 0.0,
+      "turns_since_rest": 0.0,
+      "threat": 0.0,
+      "time_pressure": 0.0,
+      "session_progress": 0.0,
+      "function_access_gap": 0.0
+    }
+  },
+  "lstm": {
+    "rmse_lstm": 0.08748642712089537,
+    "rmse_linear_baseline": 0.07022802057563376,
+    "n_sequences": 136
+  },
+  "kmeans": {
+    "best_k": 2,
+    "silhouette_scores": {
+      "2": 0.8088429390793015,
+      "3": 0.6378163921151585,
+      "4": 0.5689658838187902,
+      "5": 0.3729363643983074,
+      "6": 0.25162160281908075,
+      "7": 0.17095920505503143,
+      "8": 0.08829530009849126
+    },
+    "session_features": [
+      {
+        "session_id": "mg_scenario_game_708_abb8c23b",
+        "mean_stress": 0.6583229166666666,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.7604166666666666,
+        "rupture_rate": 0.15104166666666666,
+        "wound_pressure_mean": 0.9149479166666666,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.4789583333333334,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_709_b98c3d9b",
+        "mean_stress": 0.7368880208333333,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.8645833333333334,
+        "rupture_rate": 0.203125,
+        "wound_pressure_mean": 1.5573958333333333,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.4761458333333333,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_710_e78cf588",
+        "mean_stress": 0.6783994791666667,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.7395833333333334,
+        "rupture_rate": 0.15104166666666666,
+        "wound_pressure_mean": 0.7463541666666668,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.46427083333333335,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_711_2d49b6af",
+        "mean_stress": 0.7210885416666667,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.84375,
+        "rupture_rate": 0.15104166666666666,
+        "wound_pressure_mean": 1.5419791666666667,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.4634375,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_712_1212277e",
+        "mean_stress": 0.6471015625,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.7760416666666666,
+        "rupture_rate": 0.18229166666666666,
+        "wound_pressure_mean": 0.9089583333333334,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.4604166666666667,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_713_70c9e6e5",
+        "mean_stress": 0.7085578125,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.8072916666666666,
+        "rupture_rate": 0.125,
+        "wound_pressure_mean": 0.9934375000000001,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.46729166666666666,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_714_40985265",
+        "mean_stress": 0.726146875,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.8802083333333334,
+        "rupture_rate": 0.16145833333333334,
+        "wound_pressure_mean": 1.4628125,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.48854166666666665,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_715_e8c3ec4b",
+        "mean_stress": 0.6292270833333333,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.7708333333333334,
+        "rupture_rate": 0.19270833333333334,
+        "wound_pressure_mean": 0.7364583333333333,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.49614583333333334,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_716_e85c37db",
+        "mean_stress": 0.6354026041666666,
+        "peak_stress": 1.0,
+        "final_stress": 1.0,
+        "shadow_rate": 0.734375,
+        "rupture_rate": 0.125,
+        "wound_pressure_mean": 0.8738541666666667,
+        "rest_rate": 0.0,
+        "outcome_mean": 0.4746875,
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "cluster": 1
+      }
+    ],
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  "umap": {
+    "embedding": [
+      {
+        "session_id": "mg_scenario_game_708_abb8c23b",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": 0.06339189410209656,
+        "umap_y": 5.488711357116699,
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_709_b98c3d9b",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -1.2487549781799316,
+        "umap_y": 4.120607852935791,
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_710_e78cf588",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -0.8440201878547668,
+        "umap_y": 5.840786457061768,
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_711_2d49b6af",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -1.0898834466934204,
+        "umap_y": 3.4871318340301514,
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_712_1212277e",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -0.07360778748989105,
+        "umap_y": 6.272611618041992,
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_713_70c9e6e5",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": 0.5315379500389099,
+        "umap_y": 6.758216381072998,
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_714_40985265",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -0.5891346335411072,
+        "umap_y": 4.076023101806641,
+        "cluster": 0
+      },
+      {
+        "session_id": "mg_scenario_game_715_e8c3ec4b",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": -0.6844612956047058,
+        "umap_y": 6.629818916320801,
+        "cluster": 1
+      },
+      {
+        "session_id": "mg_scenario_game_716_e85c37db",
+        "agent_id": "a_advocate",
+        "scenario_id": "scenario_game",
+        "dominant_function": "Fi",
+        "scenario_type": "competitive",
+        "umap_x": 0.6902341246604919,
+        "umap_y": 5.801417827606201,
+        "cluster": 1
+      }
+    ]
+  }
+}

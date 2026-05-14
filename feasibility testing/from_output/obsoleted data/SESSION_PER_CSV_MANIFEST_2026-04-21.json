@@ -1,0 +1,30 @@
+{
+  "story1_fixed_scenario": {
+    "scenario_id": "fixed_scenario",
+    "source_batch_files": [
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\original_batches\\raw_events_claude_latest_curated.csv",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\original_batches\\raw_events_ml_ready_v9_claude_noforce.csv"
+    ],
+    "session_csv_count": 8,
+    "sessions_dir": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\original_batches\\sessions"
+  },
+  "story2_scenario_project": {
+    "scenario_id": "scenario_project",
+    "source_batch_files": [
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\raw_events_claude_latest_curated.csv",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\raw_events_ml_ready_v9_claude_noforce.csv",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\task03_project_solo_v9_curated_claude_noforce.csv"
+    ],
+    "session_csv_count": 15,
+    "sessions_dir": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\sessions"
+  },
+  "story3_scenario_game": {
+    "scenario_id": "scenario_game",
+    "source_batch_files": [
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\original_batches\\multi_agent_events_task07_all9_clean_text.csv",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\original_batches\\multi_agent_events_task07_all9_raw.csv"
+    ],
+    "session_csv_count": 9,
+    "sessions_dir": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\original_batches\\sessions"
+  }
+}

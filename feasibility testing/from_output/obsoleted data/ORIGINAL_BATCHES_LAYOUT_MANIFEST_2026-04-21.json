@@ -1,0 +1,34 @@
+{
+  "purpose": "Preserve untouched original batch CSVs per story for exam traceability.",
+  "copies": [
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\MIXED_BATCH_ARCHIVE\\raw_events_ml_ready_v9_claude_noforce.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\original_batches\\raw_events_ml_ready_v9_claude_noforce.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\COMBINED_ARCHIVE_FROM_ML_FOLDER\\raw_events_claude_latest_curated.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\original_batches\\raw_events_claude_latest_curated.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\MIXED_BATCH_ARCHIVE\\raw_events_ml_ready_v9_claude_noforce.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\raw_events_ml_ready_v9_claude_noforce.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\COMBINED_ARCHIVE_FROM_ML_FOLDER\\raw_events_claude_latest_curated.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\raw_events_claude_latest_curated.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\task03_project_solo_v9_curated_claude_noforce.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\original_batches\\task03_project_solo_v9_curated_claude_noforce.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\multi_agent_events_task07_all9_raw.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\original_batches\\multi_agent_events_task07_all9_raw.csv"
+    },
+    {
+      "src": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\multi_agent_events_task07_all9_clean_text.csv",
+      "dst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\original_batches\\multi_agent_events_task07_all9_clean_text.csv"
+    }
+  ],
+  "missing_sources": []
+}

@@ -1,0 +1,26 @@
+{
+  "canonical_dir": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\canonical_sets_2026-04-21",
+  "baseline_sessions_total": 29,
+  "additional_sessions_total": 81,
+  "complete_sessions_total": 110,
+  "by_scenario": {
+    "fixed_scenario": {
+      "complete_sessions": 9,
+      "rows": 216,
+      "baseline_sessions": 5,
+      "additional_sessions": 4
+    },
+    "scenario_game": {
+      "complete_sessions": 25,
+      "rows": 4848,
+      "baseline_sessions": 9,
+      "additional_sessions": 16
+    },
+    "scenario_project": {
+      "complete_sessions": 76,
+      "rows": 1824,
+      "baseline_sessions": 15,
+      "additional_sessions": 61
+    }
+  }
+}

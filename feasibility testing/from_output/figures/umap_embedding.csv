@@ -1,0 +1,12 @@
+session_id,agent_id,scenario_id,dominant_function,scenario_type,umap_x,umap_y,cluster
+mg_scenario_game_20260408_2db9f9a3,a_catalyst,scenario_game,Se,competitive,11.02557373046875,1.7114473581314087,2
+mg_scenario_game_20260409_86a8fdc3,a_catalyst,scenario_game,Se,competitive,10.419933319091797,1.9477808475494385,2
+s_run_20260324_163709_a_advocate_000,a_advocate,unknown,Fi,unknown,12.236715316772461,1.6627817153930664,0
+s_run_20260411_070206_a_catalyst_000,a_catalyst,fixed_scenario,Se,adversarial,12.185471534729004,3.1110517978668213,3
+s_run_20260411_070842_a_strategist_000,a_strategist,fixed_scenario,Ni,adversarial,11.479059219360352,3.0342600345611572,3
+s_run_20260411_072051_a_catalyst_000,a_catalyst,fixed_scenario,Se,adversarial,10.508861541748047,2.803950548171997,1
+s_run_20260411_072432_a_strategist_000,a_strategist,fixed_scenario,Ni,adversarial,11.298425674438477,3.8023908138275146,3
+s_run_20260411_073243_a_catalyst_000,a_catalyst,fixed_scenario,Se,adversarial,11.581706047058105,1.1480830907821655,2
+s_run_20260411_213627_a_mediator_000,a_mediator,fixed_scenario,Fe,adversarial,10.59727668762207,3.56020450592041,1
+s_run_20260411_213627_a_mediator_001,a_mediator,fixed_scenario,Fe,adversarial,11.922784805297852,3.7657406330108643,3
+s_run_20260411_213627_a_mediator_002,a_mediator,fixed_scenario,Fe,adversarial,12.5449857711792,2.2822425365448,0

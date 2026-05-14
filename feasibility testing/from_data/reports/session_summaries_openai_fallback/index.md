@@ -1,0 +1,16 @@
+# OpenAI Fallback Session Summaries
+
+These summaries were generated from sessions run with OpenAI fallback (not Claude).
+
+- `s_run_20260413_072906_a_catalyst_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_000.md`
+- `s_run_20260413_072906_a_catalyst_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_000.txt`
+- `s_run_20260413_072906_a_catalyst_001`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_001.md`
+- `s_run_20260413_072906_a_catalyst_001`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_001.txt`
+- `s_run_20260413_072906_a_catalyst_002`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_002.md`
+- `s_run_20260413_072906_a_catalyst_002`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_072906_a_catalyst_002.txt`
+- `s_run_20260413_074822_a_enforcer_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_074822_a_enforcer_000.md`
+- `s_run_20260413_074822_a_enforcer_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_074822_a_enforcer_000.txt`
+- `s_run_20260413_074822_a_enforcer_001`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_074822_a_enforcer_001.md`
+- `s_run_20260413_074822_a_enforcer_001`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_074822_a_enforcer_001.txt`
+- `s_run_20260413_081016_a_enforcer_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_081016_a_enforcer_000.md`
+- `s_run_20260413_081016_a_enforcer_000`: `data\reports\session_summaries_openai_fallback\story_session_s_run_20260413_081016_a_enforcer_000.txt`

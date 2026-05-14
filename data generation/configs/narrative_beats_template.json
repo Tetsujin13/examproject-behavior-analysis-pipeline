@@ -1,0 +1,66 @@
+{
+  "version": "narrative_beats_v1",
+  "description": "Scenario-agnostic beat template for immersive DM narration.",
+  "beats": {
+    "opening_hook": {
+      "goal": "Drop player directly into a living problem.",
+      "required_elements": [
+        "sensory atmosphere",
+        "named human stake",
+        "immediate pressure"
+      ]
+    },
+    "escalation": {
+      "goal": "Introduce conflicting demands through NPCs.",
+      "required_elements": [
+        "at least two opposed agendas",
+        "time sensitivity",
+        "visible social cost"
+      ]
+    },
+    "complication": {
+      "goal": "Make prior choices produce new constraints.",
+      "required_elements": [
+        "direct consequence from earlier action",
+        "new friction source",
+        "narrowing window"
+      ]
+    },
+    "compression": {
+      "goal": "Raise moral and tactical cost simultaneously.",
+      "required_elements": [
+        "non-trivial tradeoff",
+        "pressure on relationships",
+        "no clean option"
+      ]
+    },
+    "convergence": {
+      "goal": "Merge social, tactical, and legitimacy pressures.",
+      "required_elements": [
+        "public visibility",
+        "faction reaction",
+        "irreversible setup"
+      ]
+    },
+    "reckoning": {
+      "goal": "Resolve core objective with consequences.",
+      "required_elements": [
+        "decision point with cost",
+        "clear outcome effects",
+        "continuity hooks for aftermath"
+      ]
+    }
+  },
+  "turn_prompt_model": {
+    "structure": [
+      "scene framing",
+      "npc intervention",
+      "consequence of prior action",
+      "actionable pressure",
+      "open prompt"
+    ],
+    "prompt_closer": "What do you do?",
+    "freedom_clause": "You are not limited to suggested options; any plausible in-world action is valid."
+  }
+}
+

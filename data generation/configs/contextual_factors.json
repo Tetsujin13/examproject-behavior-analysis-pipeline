@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "Contextual factors that modulate personality expression and trigger deviations. Evaluated before and during story checkpoints.",
+    "scoring_note": "All intensity values are 0.0-1.0 where 0 = absent, 1.0 = maximum intensity"
+  },
+
+  "environmental_factors": {
+    "physical_setting": {
+      "description": "The physical environment the agent is operating in",
+      "options": {
+        "familiar_safe": { "stress_modifier": -0.2, "adaptation_pressure": 0.1, "description": "Home, known safe space" },
+        "familiar_public": { "stress_modifier": 0.0, "adaptation_pressure": 0.3, "description": "Known workplace, regular social venue" },
+        "unfamiliar_safe": { "stress_modifier": 0.1, "adaptation_pressure": 0.4, "description": "New but non-threatening environment" },
+        "unfamiliar_threatening": { "stress_modifier": 0.5, "adaptation_pressure": 0.6, "description": "Unknown and potentially dangerous" },
+        "hostile": { "stress_modifier": 0.8, "adaptation_pressure": 0.8, "description": "Actively threatening or dangerous" },
+        "chaotic": { "stress_modifier": 0.7, "adaptation_pressure": 0.7, "description": "Unpredictable, disordered environment" },
+        "isolated": { "stress_modifier": 0.3, "adaptation_pressure": 0.05, "description": "Alone, no social context" },
+        "crowded": { "stress_modifier": 0.4, "adaptation_pressure": 0.5, "description": "Dense with people, high stimulation" }
+      }
+    },
+    "temporal_pressure": {
+      "description": "Time constraints affecting decision-making",
+      "options": {
+        "none": { "stress_modifier": 0.0, "impulsivity_boost": 0.0 },
+        "low": { "stress_modifier": 0.1, "impulsivity_boost": 0.1 },
+        "moderate": { "stress_modifier": 0.3, "impulsivity_boost": 0.3 },
+        "high": { "stress_modifier": 0.6, "impulsivity_boost": 0.6 },
+        "critical": { "stress_modifier": 0.9, "impulsivity_boost": 0.85 }
+      }
+    },
+    "resource_scarcity": {
+      "description": "Availability of resources (food, money, tools, allies)",
+      "options": {
+        "abundant": { "stress_modifier": -0.1, "survival_mode": 0.0 },
+        "adequate": { "stress_modifier": 0.0, "survival_mode": 0.0 },
+        "limited": { "stress_modifier": 0.2, "survival_mode": 0.2 },
+        "scarce": { "stress_modifier": 0.5, "survival_mode": 0.5 },
+        "desperate": { "stress_modifier": 0.9, "survival_mode": 0.9 }
+      }
+    }
+  },
+
+  "social_factors": {
+    "group_dynamics": {
+      "description": "The social structure the agent is embedded in",
+      "options": {
+        "alone": { "conformity_pressure": 0.0, "social_masking": 0.0 },
+        "with_trusted_intimate": { "conformity_pressure": 0.1, "social_masking": 0.1 },
+        "small_trusted_group": { "conformity_pressure": 0.2, "social_masking": 0.15 },
+        "mixed_group": { "conformity_pressure": 0.5, "social_masking": 0.5 },
+        "authority_present": { "conformity_pressure": 0.7, "social_masking": 0.6 },
+        "hostile_group": { "conformity_pressure": 0.3, "social_masking": 0.8 },
+        "strangers": { "conformity_pressure": 0.4, "social_masking": 0.6 },
+        "audience_or_spotlight": { "conformity_pressure": 0.6, "social_masking": 0.7 }
+      }
+    },
+    "power_differential": {
+      "description": "Agent's relative power in the social context",
+      "options": {
+        "dominant": { "conformity_pressure": -0.2, "authenticity_freedom": 0.7, "description": "Agent holds power" },
+        "equal": { "conformity_pressure": 0.0, "authenticity_freedom": 0.5, "description": "Peer relationship" },
+        "subordinate": { "conformity_pressure": 0.5, "authenticity_freedom": 0.2, "description": "Agent is under authority" },
+        "powerless": { "conformity_pressure": 0.8, "authenticity_freedom": 0.05, "description": "Agent has no control" },
+        "contested": { "conformity_pressure": 0.3, "authenticity_freedom": 0.4, "description": "Power is being fought over" }
+      }
+    },
+    "relationship_stakes": {
+      "description": "How much the agent cares about the people involved",
+      "options": {
+        "none": { "emotional_weight": 0.0, "people_pleasing_pressure": 0.0 },
+        "acquaintance": { "emotional_weight": 0.2, "people_pleasing_pressure": 0.2 },
+        "colleague": { "emotional_weight": 0.3, "people_pleasing_pressure": 0.35 },
+        "friend": { "emotional_weight": 0.5, "people_pleasing_pressure": 0.4 },
+        "close_friend_or_family": { "emotional_weight": 0.7, "people_pleasing_pressure": 0.6 },
+        "romantic_partner": { "emotional_weight": 0.85, "people_pleasing_pressure": 0.7 },
+        "child_or_dependent": { "emotional_weight": 0.95, "people_pleasing_pressure": 0.3 },
+        "adversary": { "emotional_weight": 0.6, "people_pleasing_pressure": 0.0 }
+      }
+    },
+    "social_norms_strength": {
+      "description": "How strongly social norms are enforced in this context",
+      "options": {
+        "absent": { "conformity_multiplier": 0.0, "description": "No social norms apply (wilderness, post-collapse)" },
+        "loose": { "conformity_multiplier": 0.3, "description": "Relaxed social context (festival, party)" },
+        "moderate": { "conformity_multiplier": 0.5, "description": "Standard social expectations" },
+        "strong": { "conformity_multiplier": 0.7, "description": "Formal or professional setting" },
+        "rigid": { "conformity_multiplier": 0.9, "description": "Military, court, highly structured culture" }
+      }
+    }
+  },
+
+  "internal_state_factors": {
+    "stress_level": {
+      "description": "Agent's current accumulated stress",
+      "range": { "min": 0.0, "max": 1.0 },
+      "thresholds": {
+        "relaxed": { "max": 0.2, "grip_risk": 0.0 },
+        "normal": { "max": 0.4, "grip_risk": 0.05 },
+        "elevated": { "max": 0.6, "grip_risk": 0.2 },
+        "high": { "max": 0.8, "grip_risk": 0.5 },
+        "critical": { "max": 1.0, "grip_risk": 0.85 }
+      }
+    },
+    "emotional_state": {
+      "description": "Dominant emotional state of the agent",
+      "options": {
+        "neutral": { "deviation_modifier": 0.0, "impulsivity_modifier": 0.0 },
+        "happy": { "deviation_modifier": -0.1, "impulsivity_modifier": 0.1 },
+        "sad": { "deviation_modifier": 0.2, "impulsivity_modifier": -0.1 },
+        "angry": { "deviation_modifier": 0.4, "impulsivity_modifier": 0.5 },
+        "fearful": { "deviation_modifier": 0.5, "impulsivity_modifier": 0.3 },
+        "anxious": { "deviation_modifier": 0.3, "impulsivity_modifier": 0.2 },
+        "disgusted": { "deviation_modifier": 0.3, "impulsivity_modifier": 0.2 },
+        "surprised": { "deviation_modifier": 0.2, "impulsivity_modifier": 0.4 },
+        "grieving": { "deviation_modifier": 0.6, "impulsivity_modifier": 0.1 },
+        "euphoric": { "deviation_modifier": 0.3, "impulsivity_modifier": 0.6 },
+        "ashamed": { "deviation_modifier": 0.5, "impulsivity_modifier": 0.1 },
+        "jealous": { "deviation_modifier": 0.5, "impulsivity_modifier": 0.4 },
+        "contemptuous": { "deviation_modifier": 0.4, "impulsivity_modifier": 0.3 },
+        "hopeful": { "deviation_modifier": -0.05, "impulsivity_modifier": 0.15 },
+        "desperate": { "deviation_modifier": 0.7, "impulsivity_modifier": 0.7 }
+      }
+    },
+    "physical_state": {
+      "description": "Physical condition affecting mental state",
+      "options": {
+        "healthy_rested": { "stress_modifier": -0.1, "cognitive_penalty": 0.0 },
+        "healthy_tired": { "stress_modifier": 0.15, "cognitive_penalty": 0.1 },
+        "exhausted": { "stress_modifier": 0.4, "cognitive_penalty": 0.3 },
+        "hungry": { "stress_modifier": 0.2, "cognitive_penalty": 0.15 },
+        "injured": { "stress_modifier": 0.5, "cognitive_penalty": 0.3 },
+        "ill": { "stress_modifier": 0.4, "cognitive_penalty": 0.25 },
+        "intoxicated": { "stress_modifier": -0.1, "cognitive_penalty": 0.5 },
+        "adrenaline_surge": { "stress_modifier": 0.2, "cognitive_penalty": 0.2 }
+      }
+    },
+    "cognitive_load": {
+      "description": "How much mental capacity is being consumed",
+      "options": {
+        "minimal": { "self_awareness_reduction": 0.0, "habitual_behavior_boost": 0.0 },
+        "moderate": { "self_awareness_reduction": 0.2, "habitual_behavior_boost": 0.2 },
+        "heavy": { "self_awareness_reduction": 0.5, "habitual_behavior_boost": 0.5 },
+        "overwhelmed": { "self_awareness_reduction": 0.8, "habitual_behavior_boost": 0.8 }
+      }
+    }
+  },
+
+  "narrative_factors": {
+    "story_arc_position": {
+      "description": "Where in the narrative arc the agent currently is",
+      "options": {
+        "exposition": { "change_pressure": 0.1, "description": "Establishing normal behavior" },
+        "rising_action": { "change_pressure": 0.3, "description": "Challenges increasing" },
+        "crisis": { "change_pressure": 0.7, "description": "Maximum pressure point" },
+        "climax": { "change_pressure": 0.9, "description": "Peak decision moment" },
+        "falling_action": { "change_pressure": 0.4, "description": "Consequences unfolding" },
+        "resolution": { "change_pressure": 0.2, "description": "New equilibrium forming" }
+      }
+    },
+    "character_growth_stage": {
+      "description": "Where the agent is in their character development",
+      "options": {
+        "pre_awareness": { "deviation_openness": 0.1, "description": "Unaware of need for change" },
+        "awareness": { "deviation_openness": 0.3, "description": "Recognizing patterns" },
+        "resistance": { "deviation_openness": 0.2, "description": "Fighting against change" },
+        "experimentation": { "deviation_openness": 0.6, "description": "Trying new behaviors" },
+        "integration": { "deviation_openness": 0.4, "description": "Incorporating new traits" },
+        "mastery": { "deviation_openness": 0.2, "description": "New behavior is stable" }
+      }
+    },
+    "stakes": {
+      "description": "What is at risk in the current narrative moment",
+      "options": {
+        "trivial": { "intensity_multiplier": 0.1 },
+        "personal_comfort": { "intensity_multiplier": 0.3 },
+        "reputation": { "intensity_multiplier": 0.5 },
+        "relationships": { "intensity_multiplier": 0.6 },
+        "livelihood": { "intensity_multiplier": 0.7 },
+        "identity": { "intensity_multiplier": 0.8 },
+        "survival": { "intensity_multiplier": 0.95 },
+        "others_survival": { "intensity_multiplier": 1.0 }
+      }
+    }
+  },
+
+  "checkpoint_template": {
+    "description": "Template for evaluating context at story checkpoints (pre-story, and during key moments)",
+    "checkpoint_id": "",
+    "timestamp": "",
+    "narrative_position": "",
+    "environmental": {
+      "physical_setting": "",
+      "temporal_pressure": "",
+      "resource_scarcity": ""
+    },
+    "social": {
+      "group_dynamics": "",
+      "power_differential": "",
+      "relationship_stakes": "",
+      "social_norms_strength": ""
+    },
+    "internal": {
+      "stress_level": 0.0,
+      "emotional_state": "",
+      "physical_state": "",
+      "cognitive_load": ""
+    },
+    "narrative": {
+      "story_arc_position": "",
+      "character_growth_stage": "",
+      "stakes": ""
+    }
+  }
+}

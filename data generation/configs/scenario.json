@@ -1,0 +1,97 @@
+{
+  "scenario_id": "generic_open_crisis",
+  "title": "Open Crisis Scaffold",
+  "description": "A neutral scenario scaffold for dynamic narrative generation. The DM should create setting details, NPC identities, and evolving complications at inference time. Challenges represent pressure domains, not fixed plot beats.",
+  "decision_points": [
+    "gateway_pressure_1",
+    "gateway_pressure_2",
+    "gateway_pressure_3",
+    "gateway_pressure_4"
+  ],
+  "contexts": {
+    "gateway_pressure_1": {
+      "threat": 0.62,
+      "time_pressure": 0.58,
+      "scarcity": 0.44
+    },
+    "gateway_pressure_2": {
+      "threat": 0.69,
+      "time_pressure": 0.66,
+      "scarcity": 0.52
+    },
+    "gateway_pressure_3": {
+      "threat": 0.76,
+      "time_pressure": 0.61,
+      "scarcity": 0.63
+    },
+    "gateway_pressure_4": {
+      "threat": 0.72,
+      "time_pressure": 0.74,
+      "scarcity": 0.57
+    }
+  },
+  "challenges": [
+    {
+      "id": "gateway_pressure_1",
+      "scene_type": "social",
+      "ruleset": "social",
+      "objective": "Stabilize a tense local situation while preserving trust.",
+      "social_dilemma": "Two groups require incompatible concessions, and choosing one may alienate the other.",
+      "uncontrollable_events": [
+        "A rumor spreads faster than official clarification.",
+        "A minor incident is misinterpreted as deliberate aggression.",
+        "An influential witness gives a conflicting account."
+      ]
+    },
+    {
+      "id": "gateway_pressure_2",
+      "scene_type": "investigation",
+      "ruleset": "investigation",
+      "objective": "Clarify uncertain facts before acting on incomplete information.",
+      "social_dilemma": "A credible source asks for confidentiality that conflicts with transparency.",
+      "uncontrollable_events": [
+        "A key document is delayed or inaccessible.",
+        "A third party interrupts with partial truth.",
+        "Physical conditions reduce visibility or mobility."
+      ]
+    },
+    {
+      "id": "gateway_pressure_3",
+      "scene_type": "travel",
+      "ruleset": "travel",
+      "objective": "Move people or resources under worsening conditions.",
+      "social_dilemma": "Prioritizing speed can reduce fairness; prioritizing fairness can increase risk.",
+      "uncontrollable_events": [
+        "Route conditions change unexpectedly.",
+        "Essential supplies are damaged or misplaced.",
+        "A sudden health or fatigue issue affects key participants."
+      ]
+    },
+    {
+      "id": "gateway_pressure_4",
+      "scene_type": "other",
+      "ruleset": "other",
+      "objective": "Resolve competing priorities into a workable path forward.",
+      "social_dilemma": "Short-term safety and long-term legitimacy point to different decisions.",
+      "uncontrollable_events": [
+        "A prior decision produces delayed side effects.",
+        "Public sentiment swings after new testimony.",
+        "A trusted ally reveals a hidden constraint."
+      ]
+    }
+  ],
+  "success_conditions": [
+    "trust_stabilized",
+    "harm_reduced",
+    "path_forward_established"
+  ],
+  "failure_conditions": [
+    "trust_collapse",
+    "avoidable_harm_escalates",
+    "coordination_breakdown"
+  ],
+  "neutral_conditions": [
+    "partial_stabilization",
+    "fragile_compromise"
+  ]
+}

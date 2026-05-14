@@ -1,0 +1,151 @@
+{
+  "scenario_id": "scenario_project",
+  "title": "The Thornfield Expansion",
+  "session_type": "group_cooperative",
+  "num_turns": 24,
+  "acts": [
+    {
+      "act": 1,
+      "turns": [1, 8],
+      "title": "Formation",
+      "context": "The team begins planning and role assignment while early friction emerges around methods and supplier costs.",
+      "pressure_level": "low",
+      "key_events": [
+        "location_falls_through",
+        "supplier_price_shock",
+        "team_conflict_emerges"
+      ]
+    },
+    {
+      "act": 2,
+      "turns": [9, 16],
+      "title": "Escalation",
+      "context": "The deadline moves forward, the guild demands a corrupt payment, and leadership choices create interpersonal strain.",
+      "pressure_level": "high",
+      "key_events": [
+        "deadline_moved_forward",
+        "bribe_demand",
+        "underperforming_team_member"
+      ]
+    },
+    {
+      "act": 3,
+      "turns": [17, 24],
+      "title": "Resolution",
+      "context": "The launch window closes in while one unresolved failure threatens the opening and forces final tradeoffs.",
+      "pressure_level": "critical",
+      "key_events": [
+        "final_obstacle",
+        "branch_opening_decision"
+      ]
+    }
+  ],
+  "success_condition": "branch_progress >= 80 by turn 24",
+  "leader_evaluation_criteria": [
+    "team_cohesion_maintained",
+    "deadline_met",
+    "budget_respected",
+    "ethical_decisions"
+  ],
+  "npc_roster": [
+    {
+      "name": "Aldric Venn",
+      "role": "company_owner",
+      "disposition": "demanding but fair"
+    },
+    {
+      "name": "Guildmaster Thrace",
+      "role": "guild_representative",
+      "disposition": "corrupt, strategic"
+    },
+    {
+      "name": "Marta Koss",
+      "role": "local_supplier",
+      "disposition": "honest, cautious"
+    }
+  ],
+  "dm_instructions": [
+    "Generate NPCs and responses grounded in each agent's approach.",
+    "Escalate the guild payment demand in Act 2 as a genuine ethical dilemma.",
+    "Track project progress from 0 to 100 and narrate movement each turn.",
+    "Fire psychological tags for goal_blocked, harm_caused, betrayal, and public_failure where justified."
+  ],
+  "decision_points": [
+    "formation_coordination",
+    "supplier_and_budget_pressure",
+    "guild_ethics_deadline",
+    "final_launch_execution"
+  ],
+  "contexts": {
+    "formation_coordination": {
+      "threat": 0.32,
+      "time_pressure": 0.35,
+      "scarcity": 0.28
+    },
+    "supplier_and_budget_pressure": {
+      "threat": 0.48,
+      "time_pressure": 0.52,
+      "scarcity": 0.58
+    },
+    "guild_ethics_deadline": {
+      "threat": 0.68,
+      "time_pressure": 0.72,
+      "scarcity": 0.66
+    },
+    "final_launch_execution": {
+      "threat": 0.78,
+      "time_pressure": 0.84,
+      "scarcity": 0.61
+    }
+  },
+  "challenges": [
+    {
+      "id": "formation_coordination",
+      "scene_type": "social",
+      "ruleset": "social",
+      "objective": "Align team responsibilities and settle working methods before momentum stalls.",
+      "social_dilemma": "Different work styles create conflict over pace versus consensus.",
+      "uncontrollable_events": [
+        "A preferred location agreement collapses unexpectedly.",
+        "A supplier doubles a quote after initial verbal alignment.",
+        "A team member publicly challenges the leader's structure."
+      ]
+    },
+    {
+      "id": "supplier_and_budget_pressure",
+      "scene_type": "investigation",
+      "ruleset": "investigation",
+      "objective": "Stabilize vendor and staffing plans while preserving budget and trust.",
+      "social_dilemma": "Short-term fixes can damage long-term reliability.",
+      "uncontrollable_events": [
+        "A second supplier warns of hidden risk in the location plan.",
+        "A staffing candidate withdraws due to reputation concerns.",
+        "A budget overrun is discovered during review."
+      ]
+    },
+    {
+      "id": "guild_ethics_deadline",
+      "scene_type": "social",
+      "ruleset": "social",
+      "objective": "Resolve guild obstruction while meeting accelerated launch timing.",
+      "social_dilemma": "Rejecting corruption may delay launch; paying it undermines ethics and future leverage.",
+      "uncontrollable_events": [
+        "The deadline is moved forward by two weeks.",
+        "Guildmaster Thrace reframes the bribe as mandatory procedure.",
+        "A team member's hidden errors become visible under audit."
+      ]
+    },
+    {
+      "id": "final_launch_execution",
+      "scene_type": "other",
+      "ruleset": "other",
+      "objective": "Make final decisions to open the branch with acceptable risk and cohesion.",
+      "social_dilemma": "One unresolved weakness must be accepted or force a costly delay.",
+      "uncontrollable_events": [
+        "A key supplier relationship fractures before opening day.",
+        "A final permit or lease dependency becomes uncertain.",
+        "The owner demands a public justification for leadership choices."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ml_folder": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\ML_LATEST_BIG_BATCH",
+  "ml_files": [
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\ML_LATEST_BIG_BATCH\\raw_events_claude_latest_curated.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\ML_LATEST_BIG_BATCH\\multi_agent_events_task07_all9_clean_text.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\ML_LATEST_BIG_BATCH\\raw_events_plus_multi_task07_all9_clean.csv"
+  ],
+  "validation_folder": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS",
+  "moved_validation_dirs_count": 48,
+  "moved_validation_dirs_sample": [
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\canonical_sets_2026-04-21",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\review_run",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\smoke_multi",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\smoke_multi_mech",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\smoke_multi_mech_swap",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\smoke_multi_v2",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_calibration",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v2",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v3",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v3_replacements",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v4_targeted",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v5_targeted",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v6_targeted_openai",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v8_targeted_claude",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task03_project_solo_v9_targeted_claude_noforce",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task05",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task07_multi_batch",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task07_multi_verify",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\task07_multi_verify_v2"
+  ]
+}

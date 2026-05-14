@@ -1,0 +1,379 @@
+{
+  "created_at_utc": "2026-03-24T16:29:17.562276+00:00",
+  "simulation": {
+    "run_id": "run_20260324_162353",
+    "rows": 9,
+    "num_agents": 1,
+    "num_decision_points": 6,
+    "num_seeds": 1,
+    "generation_mode": "agentic",
+    "model_backend": "openai_responses_api",
+    "sessions": 1,
+    "narratives_jsonl": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\raw\\narratives.jsonl",
+    "session_data_dir": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\raw\\sessions",
+    "freeform_enabled": true,
+    "freeform_active": true,
+    "openworld_enabled": true,
+    "story_framework": "llm_generated",
+    "truncated_due_to_time": true,
+    "max_wallclock_seconds": 180
+  },
+  "processing": {
+    "version": "processed_20260324_162709",
+    "created_at_utc": "2026-03-24T16:27:09.466680+00:00",
+    "rows": 9,
+    "columns": [
+      "run_id",
+      "generation_mode",
+      "turn_id",
+      "seed",
+      "session_id",
+      "conversation_id",
+      "scene_id",
+      "turn_index",
+      "agent_id",
+      "threat",
+      "time_pressure",
+      "scarcity",
+      "bravery",
+      "caution",
+      "cooperation",
+      "curiosity",
+      "discipline",
+      "deception",
+      "action_text",
+      "dm_narrative",
+      "agent_utterance",
+      "roll_type",
+      "d20_roll",
+      "total_roll",
+      "target_number",
+      "damage",
+      "is_critical",
+      "risk_level",
+      "cooperation_level",
+      "rule_violation",
+      "outcome_label",
+      "outcome_score",
+      "rule_refs",
+      "timestamp_utc",
+      "action_is_aggressive",
+      "action_is_supportive",
+      "archetype_catalyst",
+      "decision_point_ch_01_rescue_authority",
+      "decision_point_ch_02_resource_allocation",
+      "decision_point_ch_03_public_trust_fracture",
+      "decision_point_ch_04_faction_betrayal",
+      "decision_point_ch_05_the_ashfall_returns",
+      "decision_point_ch_06_aftermath_and_reckoning",
+      "action_type_defend",
+      "action_type_investigate",
+      "action_type_support",
+      "risk_band_low",
+      "risk_band_medium",
+      "risk_band_high",
+      "coop_band_low",
+      "coop_band_medium",
+      "coop_band_high"
+    ],
+    "source_raw_csv": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\raw\\raw_events.csv",
+    "processed_csv": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\processed\\processed_events.csv"
+  },
+  "ml": {
+    "supervised": {
+      "random_forest_accuracy": 1.0,
+      "random_forest_precision_weighted": 1.0,
+      "random_forest_recall_weighted": 1.0,
+      "random_forest_f1_weighted": 1.0,
+      "svm_accuracy": 1.0,
+      "svm_precision_weighted": 1.0,
+      "svm_recall_weighted": 1.0,
+      "svm_f1_weighted": 1.0,
+      "baseline_accuracy": 0.0,
+      "baseline_f1_weighted": 0.0
+    },
+    "unsupervised": {
+      "silhouette_score": 0.0,
+      "cluster_summary": [
+        {
+          "cluster_id": 0,
+          "rows": 2,
+          "mean_risk": 0.6875000000000001,
+          "mean_cooperation": 0.8076923076923077,
+          "mean_rule_violation": 0.0
+        },
+        {
+          "cluster_id": 1,
+          "rows": 3,
+          "mean_risk": 0.6666666666666666,
+          "mean_cooperation": 0.8717948717948718,
+          "mean_rule_violation": 0.3333333333333333
+        },
+        {
+          "cluster_id": 2,
+          "rows": 3,
+          "mean_risk": 0.7916666666666669,
+          "mean_cooperation": 0.6666666666666666,
+          "mean_rule_violation": 0.0
+        },
+        {
+          "cluster_id": 3,
+          "rows": 1,
+          "mean_risk": 1.0,
+          "mean_cooperation": 0.6153846153846154,
+          "mean_rule_violation": 0.0
+        }
+      ],
+      "cluster_assignments_csv": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\models\\cluster_assignments.csv"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "supervised": {
+        "random_forest_accuracy": 1.0,
+        "random_forest_precision_weighted": 1.0,
+        "random_forest_recall_weighted": 1.0,
+        "random_forest_f1_weighted": 1.0,
+        "svm_accuracy": 1.0,
+        "svm_precision_weighted": 1.0,
+        "svm_recall_weighted": 1.0,
+        "svm_f1_weighted": 1.0,
+        "baseline_accuracy": 0.0,
+        "baseline_f1_weighted": 0.0
+      },
+      "unsupervised": {
+        "silhouette_score": 0.0,
+        "cluster_summary": [
+          {
+            "cluster_id": 0,
+            "rows": 2,
+            "mean_risk": 0.6875000000000001,
+            "mean_cooperation": 0.8076923076923077,
+            "mean_rule_violation": 0.0
+          },
+          {
+            "cluster_id": 1,
+            "rows": 3,
+            "mean_risk": 0.6666666666666666,
+            "mean_cooperation": 0.8717948717948718,
+            "mean_rule_violation": 0.3333333333333333
+          },
+          {
+            "cluster_id": 2,
+            "rows": 3,
+            "mean_risk": 0.7916666666666669,
+            "mean_cooperation": 0.6666666666666666,
+            "mean_rule_violation": 0.0
+          },
+          {
+            "cluster_id": 3,
+            "rows": 1,
+            "mean_risk": 1.0,
+            "mean_cooperation": 0.6153846153846154,
+            "mean_rule_violation": 0.0
+          }
+        ],
+        "cluster_assignments_csv": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\models\\cluster_assignments.csv"
+      }
+    },
+    "key_patterns": [
+      "High cooperation traits increase support actions and success likelihood.",
+      "Rule violations correlate with elevated failure rates.",
+      "Risk-heavy profiles create clearer cluster separation."
+    ],
+    "limitations": [
+      "Rule matching is keyword-based and not semantic retrieval.",
+      "Simulation behavior is synthetic and does not include live players.",
+      "Outcome labels are generated from modeled probability, not human annotation."
+    ],
+    "plots": [
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\decision_distribution.png",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\personality_vs_behavior.png",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\clusters_pca.png",
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\plots\\behavior_drift.png"
+    ]
+  },
+  "story_summary": {
+    "sessions": 1,
+    "rows": 9,
+    "output": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\reports\\story_summary.md",
+    "output_txt": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\reports\\story_summary.txt"
+  },
+  "personality": {
+    "skipped": false,
+    "genre": "literary_drama",
+    "selection_mode": "top_k",
+    "scenario_title": "Open World",
+    "ensemble": {
+      "a_catalyst": {
+        "agent_name": "Fen Ashby, the Spark",
+        "type_code": "ISFJ",
+        "type_name": "The Defender",
+        "temperament": "SJ",
+        "selection_probability": 0.147818,
+        "distribution_top5": {
+          "ISFJ": 0.147818,
+          "ISTJ": 0.113898,
+          "ESFJ": 0.108007,
+          "ISFP": 0.102116,
+          "ENFP": 0.086762
+        }
+      }
+    },
+    "state_path": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\personality\\pipeline_state.json",
+    "instruction_paths": [
+      "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\personality\\instructions_a_catalyst.md"
+    ],
+    "diagnostics": {
+      "a_catalyst": {
+        "agent": "Fen Ashby, the Spark",
+        "core_type": "ISFJ - The Defender",
+        "total_deviation": 0.95,
+        "checkpoints_processed": 10,
+        "active_deviations": [
+          {
+            "trigger": "defense_mechanism_grip",
+            "category": "PID",
+            "magnitude": 0.326,
+            "direction": "toward_inferior_function",
+            "recovery_speed": 0.4,
+            "context": "stress=1.00, grip_risk=0.50",
+            "still_active": true
+          },
+          {
+            "trigger": "self_awareness_failure",
+            "category": "PID",
+            "magnitude": 0.63,
+            "direction": "toward_habitual_shadow_traits",
+            "recovery_speed": 0.7,
+            "context": "awareness_loss=0.80",
+            "still_active": true
+          },
+          {
+            "trigger": "emotional_regulation_failure",
+            "category": "PID",
+            "magnitude": 0.249,
+            "direction": "toward_emotion_driven_behavior",
+            "recovery_speed": 0.6,
+            "context": "emotion=desperate, override=0.70",
+            "still_active": true
+          },
+          {
+            "trigger": "situationist_override",
+            "category": "SGO",
+            "magnitude": 0.185,
+            "direction": "toward_situational_demand",
+            "recovery_speed": 0.8,
+            "context": "intensity=1.00, rigidity=0.65",
+            "still_active": true
+          }
+        ],
+        "context_history": [
+          {
+            "checkpoint": "pre_story",
+            "stress": 0.2,
+            "emotion": "neutral",
+            "arc_position": "exposition",
+            "stakes": "trivial"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t1",
+            "stress": 0.762,
+            "emotion": "desperate",
+            "arc_position": "exposition",
+            "stakes": "survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t2",
+            "stress": 0.642,
+            "emotion": "neutral",
+            "arc_position": "rising_action",
+            "stakes": "severe"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t3",
+            "stress": 0.873,
+            "emotion": "desperate",
+            "arc_position": "rising_action",
+            "stakes": "survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t4",
+            "stress": 0.552,
+            "emotion": "neutral",
+            "arc_position": "midpoint",
+            "stakes": "major"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t5",
+            "stress": 0.72,
+            "emotion": "neutral",
+            "arc_position": "crisis",
+            "stakes": "survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t6",
+            "stress": 0.873,
+            "emotion": "desperate",
+            "arc_position": "crisis",
+            "stakes": "survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t7",
+            "stress": 0.807,
+            "emotion": "desperate",
+            "arc_position": "climax",
+            "stakes": "survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t8",
+            "stress": 0.927,
+            "emotion": "desperate",
+            "arc_position": "climax",
+            "stakes": "others_survival"
+          },
+          {
+            "checkpoint": "s_run_20260324_162353_a_catalyst_000#t9",
+            "stress": 0.687,
+            "emotion": "neutral",
+            "arc_position": "resolution",
+            "stakes": "severe"
+          }
+        ],
+        "personality_integrity": 0.05,
+        "grip_active": true,
+        "dominant_layer": "self_awareness_failure"
+      }
+    },
+    "runtime_context_summary": {
+      "a_catalyst": {
+        "checkpoints_processed": 9,
+        "max_deviation": 0.95,
+        "final_deviation": 0.95,
+        "final_dominant_layer": "self_awareness_failure",
+        "active_deviation_count": 4
+      }
+    },
+    "timeline_paths": {
+      "a_catalyst": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\personality\\timeline_a_catalyst.json"
+    }
+  },
+  "quality_report": {
+    "skipped": false,
+    "output_json": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\reports\\quality_report.json",
+    "output_md": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\data\\reports\\quality_report.md",
+    "session_summary": {
+      "total_turns": 18,
+      "dm_turns": 9,
+      "player_turns": 9
+    },
+    "dm_overall_score": 8.2,
+    "player_overall_human_score": 7.8
+  },
+  "generation_mode": "agentic",
+  "agent_filter": [
+    "a_catalyst"
+  ],
+  "scenario_id": "openworld_generated",
+  "warnings": []
+}

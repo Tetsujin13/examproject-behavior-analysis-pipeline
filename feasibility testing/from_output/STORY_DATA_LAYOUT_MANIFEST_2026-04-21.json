@@ -1,0 +1,19 @@
+{
+  "story_data_root": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES",
+  "story_folders": {
+    "story1_fixed_scenario": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario",
+    "story2_scenario_project": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project",
+    "story3_scenario_game": "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game"
+  },
+  "moved_files_or_dirs": [
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\multi_agent_events_task07_all9_clean_text.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story3_scenario_game\\multi_agent_events_task07_all9_raw.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\task03_project_solo_v9_curated_claude_noforce.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\MIXED_BATCH_ARCHIVE\\raw_events_ml_ready_v9_claude_noforce.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\VALIDATION_AND_TEST_RUNS\\OLD_INCORRECT_ML_LAYOUT"
+  ],
+  "created_split_files": [
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story1_fixed_scenario\\raw_events_ml_ready_v9_claude_noforce__fixed_scenario_only.csv",
+    "C:\\Users\\steff\\PycharmProjects\\ExamProject\\output\\STORY_DATA_FILES\\story2_scenario_project\\raw_events_ml_ready_v9_claude_noforce__scenario_project_only.csv"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "saved_at": "2026-03-24T16:40:22.242995+00:00",
+  "agents": {
+    "a_advocate": {
+      "agent_id": "a_advocate",
+      "agent_name": "Soren Tal, the Witness",
+      "core_type_code": "ISTJ",
+      "layers": [],
+      "active_deviations": [
+        {
+          "trigger_id": "defense_mechanism_grip",
+          "category": "PID",
+          "magnitude": 0.379,
+          "direction": "toward_inferior_function",
+          "active": true,
+          "source_context": "stress=1.00, grip_risk=0.85"
+        },
+        {
+          "trigger_id": "self_awareness_failure",
+          "category": "PID",
+          "magnitude": 0.64,
+          "direction": "toward_habitual_shadow_traits",
+          "active": true,
+          "source_context": "awareness_loss=0.80"
+        },
+        {
+          "trigger_id": "situationist_override",
+          "category": "SGO",
+          "magnitude": 0.083,
+          "direction": "toward_situational_demand",
+          "active": true,
+          "source_context": "intensity=0.95, rigidity=0.90"
+        }
+      ],
+      "context_snapshots": [
+        {
+          "checkpoint_id": "pre_story",
+          "stress_level": 0.2,
+          "emotional_state": "neutral",
+          "story_arc_position": "exposition",
+          "stakes": "trivial"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t1",
+          "stress_level": 0.777,
+          "emotional_state": "neutral",
+          "story_arc_position": "exposition",
+          "stakes": "survival"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t2",
+          "stress_level": 0.732,
+          "emotional_state": "neutral",
+          "story_arc_position": "rising_action",
+          "stakes": "survival"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t3",
+          "stress_level": 0.756,
+          "emotional_state": "desperate",
+          "story_arc_position": "rising_action",
+          "stakes": "severe"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t4",
+          "stress_level": 0.636,
+          "emotional_state": "neutral",
+          "story_arc_position": "midpoint",
+          "stakes": "severe"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t5",
+          "stress_level": 0.732,
+          "emotional_state": "neutral",
+          "story_arc_position": "midpoint",
+          "stakes": "survival"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t6",
+          "stress_level": 0.69,
+          "emotional_state": "neutral",
+          "story_arc_position": "crisis",
+          "stakes": "severe"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t7",
+          "stress_level": 0.636,
+          "emotional_state": "neutral",
+          "story_arc_position": "crisis",
+          "stakes": "severe"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t8",
+          "stress_level": 0.852,
+          "emotional_state": "desperate",
+          "story_arc_position": "climax",
+          "stakes": "survival"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t9",
+          "stress_level": 0.732,
+          "emotional_state": "neutral",
+          "story_arc_position": "climax",
+          "stakes": "survival"
+        },
+        {
+          "checkpoint_id": "s_run_20260324_163709_a_advocate_000#t10",
+          "stress_level": 0.81,
+          "emotional_state": "desperate",
+          "story_arc_position": "resolution",
+          "stakes": "survival"
+        }
+      ],
+      "total_deviation_magnitude": 0.95,
+      "effective_profile_summary": {
+        "communication_tone": "strained, uncharacteristic",
+        "risk_tolerance": 0.25,
+        "active_shadow_traits": [
+          "inflexible",
+          "judgmental",
+          "overly cautious",
+          "resistant to change",
+          "emotionally distant"
+        ],
+        "dominant_layer": "self_awareness_failure"
+      },
+      "custom_instructions": "# Agent Personality Profile: Soren Tal, the Witness\n## Core Type: ISTJ — The Logistician\n## Temperament: SJ\n\n### Cognitive Function Stack\n- **Dominant**: Si — Introverted Sensing\n  Stores and compares detailed internal impressions of past experiences; values tradition and reliability\n- **Auxiliary**: Te — Extraverted Thinking\n  Organizes the external world through facts, logic, and established procedures\n- **Tertiary**: Fi — Introverted Feeling\n  Developing sense of personal values; quiet loyalty\n- **Inferior**: Ne — Extraverted Intuition\n  Possibility exploration; weakest function, may catastrophize about unknown futures\n\n### Current Behavioral Profile\n- **Communication tone**: strained, uncharacteristic\n- **Conflict approach**: reactive, inferior-function driven\n- **Risk tolerance**: 0.25\n- **Dominant behavioral layer**: self_awareness_failure\n\n### Narrative Voice\n- **Inner monologue**: factual, comparative, duty-bound, detail-noticing\n- **Emotional expression**: understated, shown through actions not words\n- **Humor style**: dry, situational, factual irony\n\n### Core Values: duty, reliability, tradition, order, integrity, thoroughness\n\n### ⚠ Active Personality Deviations\nTotal deviation magnitude: 0.95\n- **defense_mechanism_grip** (mag: 0.38) → toward_inferior_function\n- **self_awareness_failure** (mag: 0.64) → toward_habitual_shadow_traits\n- **situationist_override** (mag: 0.08) → toward_situational_demand\n\n### 🔴 GRIP STATE ACTIVE\nThe agent is operating through their inferior function.\nGrip behavior: Falls into inferior Ne — may catastrophize about worst-case scenarios, become paranoid about future possibilities, or uncharacteristically impulsive\n\n### Active Shadow Traits: inflexible, judgmental, overly cautious, resistant to change, emotionally distant\nThese traits are currently influencing behavior due to stress or deviation.\n\n### Behavioral Directives\nWhen generating this agent's dialogue, actions, and inner thoughts:\n- Core personality is significantly overridden. Behavior is primarily driven by: self_awareness_failure\n- Show moments of the true self breaking through the deviation.\n- Shadow traits are dominant: inflexible, judgmental, overly cautious, resistant to change, emotionally distant\n"
+    }
+  }
+}

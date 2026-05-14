@@ -1,0 +1,81 @@
+{
+  "total_turns": 144,
+  "fallback_count": 103,
+  "fallback_rate": 0.7152777777777778,
+  "fallback_by_reason": {
+    "reasoning_default": 86,
+    "spoken_blocklist": 0,
+    "compound_action_description": 17,
+    "service_staff_blocklist": 0,
+    "null_or_none": 0
+  },
+  "fallback_by_agent": {
+    "a_advocate": {
+      "fallback_count": 11,
+      "total": 18,
+      "fallback_rate": 0.6111111111111112
+    },
+    "a_catalyst": {
+      "fallback_count": 14,
+      "total": 18,
+      "fallback_rate": 0.7777777777777778
+    },
+    "a_connector": {
+      "fallback_count": 14,
+      "total": 18,
+      "fallback_rate": 0.7777777777777778
+    },
+    "a_enforcer": {
+      "fallback_count": 12,
+      "total": 18,
+      "fallback_rate": 0.6666666666666666
+    },
+    "a_mediator": {
+      "fallback_count": 12,
+      "total": 18,
+      "fallback_rate": 0.6666666666666666
+    },
+    "a_operator": {
+      "fallback_count": 13,
+      "total": 18,
+      "fallback_rate": 0.7222222222222222
+    },
+    "a_steward": {
+      "fallback_count": 15,
+      "total": 18,
+      "fallback_rate": 0.8333333333333334
+    },
+    "a_strategist": {
+      "fallback_count": 12,
+      "total": 18,
+      "fallback_rate": 0.6666666666666666
+    }
+  },
+  "fallback_by_action_type": {
+    "deceive": {
+      "fallback_count": 7,
+      "total": 8,
+      "fallback_rate": 0.875
+    },
+    "defend": {
+      "fallback_count": 9,
+      "total": 14,
+      "fallback_rate": 0.6428571428571429
+    },
+    "investigate": {
+      "fallback_count": 1,
+      "total": 17,
+      "fallback_rate": 0.058823529411764705
+    },
+    "retreat": {
+      "fallback_count": 73,
+      "total": 73,
+      "fallback_rate": 1.0
+    },
+    "support": {
+      "fallback_count": 13,
+      "total": 32,
+      "fallback_rate": 0.40625
+    }
+  }
+}
